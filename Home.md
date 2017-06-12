@@ -11,5 +11,6 @@ document.getElementById('iframe').addEventListener('load',
             }
         )
 ```
-Import svyPhonegap web service through source (GIT) or web package manager to use in Servoy solution.
+
+Import svyPhonegap web service through source (GIT) or web package manager to use in your Servoy solution.
 
