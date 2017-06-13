@@ -21,6 +21,8 @@ Import svyPhonegap web service through source (GIT) or web package manager to us
 To see a Servoy example solution that utilizes this web service check out [svyMobile](https://github.com/Servoy/svyMobile/).
 
 # Wiki Documentation for specific services
+For the web services to function, we need to have also installed the particular phonegap plugins mentioned.
+
 [Bridge](https://github.com/Servoy/svyPhonegap/wiki/Bridge)
 
 [Browser](https://github.com/Servoy/svyPhonegap/wiki/Browser)
