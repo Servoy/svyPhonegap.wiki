@@ -17,10 +17,10 @@ document.getElementById('iframe').addEventListener('load',
 
 Import svyPhonegap web service through source (GIT) or web package manager to use in your Servoy solution.
 
-# Working Example
-To see a Servoy example solution that utilizes this web service check out [svyMobile](https://github.com/Servoy/svyMobile/).
+# Working Example Solution
+To see a Servoy solution that utilizes this web service check out [svyMobile](https://github.com/Servoy/svyMobile/).
 
-# Documentaion on pecific services or plugins
+# Documentaion on specific services or plugins
 For the web services to function, we need to have also installed the particular phonegap plugins mentioned.
 
 [Browser](https://github.com/Servoy/svyPhonegap/wiki/Browser) In-app browser related functions
