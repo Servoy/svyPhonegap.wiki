@@ -6,7 +6,7 @@ cordova-plugin-camera
 
 ## Method Summary
 ### getPicture
-Open a link on device's default browser
+Take (using camera) or get an image file from the device's default gallery.
 
 **Params**
 
