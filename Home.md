@@ -20,7 +20,9 @@ Import svyPhonegap web service through source (GIT) or web package manager to us
 # Working Example
 To see a Servoy example solution that utilizes this web service check out [svyMobile](https://github.com/Servoy/svyMobile/).
 
-# API for specific plugins
-[Phonegap Bridge](https://github.com/))
-[Camera](https://github.com/))
-[Location](https://github.com/))
+# Wiki Documentation for specific services
+[Bridge](https://github.com/Servoy/svyPhonegap/wiki/Bridge)
+
+[Camera](https://github.com/Servoy/svyPhonegap/wiki/Camera)
+
+[Location](https://github.com/Servoy/svyPhonegap/wiki/Location)
