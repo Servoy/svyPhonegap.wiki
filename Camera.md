@@ -14,5 +14,8 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Function | successCallback | on success callback | Optional
 Function | errorCallback | on error callback | Optional
-Object | options | options object | Optional
+Object | options | Options object | Optional
+
+The options object's parameters can be aquired from the (cordova-plugin-camera)[https://github.com/apache/cordova-plugin-camera]
+
 
