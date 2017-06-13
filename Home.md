@@ -25,7 +25,7 @@ For the web services to function, we need to have also installed the particular 
 
 [Bridge](https://github.com/Servoy/svyPhonegap/wiki/Bridge) Main bridge service
 
-[Browser](https://github.com/Servoy/svyPhonegap/wiki/Browser) In app browser related functions
+[Browser](https://github.com/Servoy/svyPhonegap/wiki/Browser) In-app browser related functions
 
 [Camera](https://github.com/Servoy/svyPhonegap/wiki/Camera) Camera and media functions
 
