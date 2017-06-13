@@ -23,6 +23,8 @@ To see a Servoy example solution that utilizes this web service check out [svyMo
 # Wiki Documentation for specific services
 [Bridge](https://github.com/Servoy/svyPhonegap/wiki/Bridge)
 
+[Browser](https://github.com/Servoy/svyPhonegap/wiki/Bridge)
+
 [Camera](https://github.com/Servoy/svyPhonegap/wiki/Camera)
 
 [Location](https://github.com/Servoy/svyPhonegap/wiki/Location)
