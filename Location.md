@@ -19,7 +19,8 @@ Object | options | Options {maximumAge: Number, timeout: Number, enableHighAccur
 # Example Usage
 ```javascript
 //watch when location changes.
-plugins.svyphonegapLocation.watchPosition(null,getLocationSuccess,getLocationFail,{ enableHighAccuracy: true })
+var options = { enableHighAccuracy: true }
+plugins.svyphonegapLocation.watchPosition(null, getLocationSuccess, getLocationFail, options);
 
 /**
  * Callback when location is acquired
