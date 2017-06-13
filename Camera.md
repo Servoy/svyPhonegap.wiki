@@ -26,6 +26,7 @@ var options = {
   sourceType: 1,
   correctOrientation: true
 }
+
 plugins.svyphonegapCamera.getPicture(getPicSuccess, getPicFail, options);
 
 /**
