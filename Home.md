@@ -23,10 +23,10 @@ To see a Servoy example solution that utilizes this web service check out [svyMo
 # Wiki Documentation for specific services
 For the web services to function, we need to have also installed the particular phonegap plugins mentioned.
 
-[Bridge](https://github.com/Servoy/svyPhonegap/wiki/Bridge)
+[Bridge](https://github.com/Servoy/svyPhonegap/wiki/Bridge) Main bridge service
 
-[Browser](https://github.com/Servoy/svyPhonegap/wiki/Browser)
+[Browser](https://github.com/Servoy/svyPhonegap/wiki/Browser) In app browser related functions
 
-[Camera](https://github.com/Servoy/svyPhonegap/wiki/Camera)
+[Camera](https://github.com/Servoy/svyPhonegap/wiki/Camera) Camera and media functions
 
-[Location](https://github.com/Servoy/svyPhonegap/wiki/Location)
+[Location](https://github.com/Servoy/svyPhonegap/wiki/Location) Geolocation functionality
