@@ -1,7 +1,19 @@
-# Required Phonegap plugins
+Required Phonegap plugins
+--------------------
+cordova-plugin-inappbrowser
+
+cordova-plugin-device
 
 
+# API Documentation 
 
-# API
+## Method Summary
+### OpenExternalLink
+Open a link on device's default browser
 
-OpenExternalLink
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+String| url | html address of web page | Required
+
