@@ -16,6 +16,27 @@ Function | successCallback | on success callback | Optional
 Function | errorCallback | on error callback | Optional
 Object | options | Options {maximumAge: Number, timeout: Number, enableHighAccuracy: Boolean} | Optional
 
+### watchPosition
+Add a watcher to keep track of the GPS position.  Will send this information back to the successCallback callback with a Position object as the parameter. If there is an error, the errorCallback function is passed a PositionError object. 
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+Function | onWatchSetCallback| on success callback (gets a watcherID)  | Optional
+Function | successCallback | on success callback | Optional
+Function | errorCallback | on error callback | Optional
+Object | options | Options {maximumAge: Number, timeout: Number, enableHighAccuracy: Boolean} | Optional
+
+### clearWatch
+Remove a watcher 
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+Number | watchId| watchID to remove | Optional
+
 # Example Usage
 ```javascript
 //watch when location changes.
