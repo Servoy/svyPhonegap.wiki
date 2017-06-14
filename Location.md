@@ -29,7 +29,7 @@ Function | errorCallback | on error callback | Optional
 Object | options | Options {maximumAge: Number, timeout: Number, enableHighAccuracy: Boolean} | Optional
 
 ### clearWatch
-Remove a watcher. 
+Remove an existing watcher which will disable tracking of location.
 
 **Params**
 
