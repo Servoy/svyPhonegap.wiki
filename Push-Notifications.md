@@ -26,9 +26,9 @@ Function | successCallback | on success callback | Optional
 Function | errorCallback | on error callback | Optional
 
 ### subscribeToTopic
-*Subscribe to a topic and get notifications
-*All devices are subscribed automatically to 'all' and 'ios' or 'android' topic respectively.
-*Must match the following regular expression: "[a-zA-Z0-9-_.~%]{1,900}".
+Subscribe to a topic and get notifications
+All devices are subscribed automatically to 'all' and 'ios' or 'android' topic respectively.
+Topic String must match the following regular expression: "[a-zA-Z0-9-_.~%]{1,900}".
 
 **Params**
 
@@ -39,9 +39,9 @@ Function | errorCallback | on error callback | Optional
 String | Topic | Topic to subscribe | Required
 
 ### unubscribeFromTopic
-*unSubscribe from a topic and no longer receive notifications
-*All devices are subscribed automatically to 'all' and 'ios' or 'android' topic respectively.
-*Must match the following regular expression: "[a-zA-Z0-9-_.~%]{1,900}".
+unSubscribe from a topic and no longer receive notifications
+All devices are subscribed automatically to 'all' and 'ios' or 'android' topic respectively.
+Topic String must match the following regular expression: "[a-zA-Z0-9-_.~%]{1,900}".
 
 **Params**
 
@@ -52,7 +52,7 @@ Function | errorCallback | on error callback | Optional
 String | Topic | Topic to unsubscribe from | Required
 
 ### onNotification
-*Define the behavior receiving a notification
+Define the behavior receiving a notification
 
 **Params**
 
@@ -63,8 +63,8 @@ Function | successCallback | on success callback | Optional
 Function | errorCallback | on error callback | Optional
 
 ### sendNotification
-*Send a notification to devices that are subscribed to a particular topic
-*an Authkey is required from Google Firebase Cloud Messaging Service
+Send a notification to devices that are subscribed to a particular topic.
+An Server key is required from Google Firebase Cloud Messaging Service
 
 **Params**
 
@@ -81,7 +81,29 @@ Function | errorCallback | on error callback | Optional
 
 # Example Usage
 ```javascript
-//watch when location changes.
+//Subscribe to a topic and initialize tokens
+function onShow(firstShow, event) {
+	plugins.svyBlockUI.stop();
+	//initialize and generate notification token
+	plugins.svyphonegapPush.getToken(updateToken, error);
+	plugins.svyphonegapPush.onTokenRefresh(updateToken, error)
+	//subscribe to notifications where topic = svyMobile
+	plugins.svyphonegapPush.subscribeToTopic(success, error, 'svyMobile')
+	//when receiving a notification display a message if UI is visible.
+	plugins.svyphonegapPush.onNotification(showMessage, success, error)
+	return _super.onShow(firstShow, event)
+}
 
+function updateToken(t) {
+	token = t;
+}
+
+function showMessage(data) {
+	if (data.wasTapped) {
+		plugins.dialogs.showInfoDialog('INFO', 'Notification received while UI closed.')
+	} else {
+		plugins.dialogs.showInfoDialog('INFO', 'Notification received while UI visible.')
+	}
+}
 
 ```
