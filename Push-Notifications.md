@@ -64,7 +64,7 @@ Function | errorCallback | on error callback | Optional
 
 ### sendNotification
 Send a notification to devices that are subscribed to a particular topic.
-An Server key is required from Google Firebase Cloud Messaging Service
+An Server key is required from Google Firebase Cloud Messaging Service.  You can get one [here](https://firebase.google.com/) 
 
 **Params**
 
