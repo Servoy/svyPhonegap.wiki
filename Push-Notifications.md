@@ -81,22 +81,17 @@ Function | errorCallback | on error callback | Optional
 
 # Example Usage
 ```javascript
-//Subscribe to a topic and initialize tokens
-function onShow(firstShow, event) {
-	plugins.svyBlockUI.stop();
-	//initialize and generate notification token
-	plugins.svyphonegapPush.getToken(updateToken, error);
-	plugins.svyphonegapPush.onTokenRefresh(updateToken, error)
-	//subscribe to notifications where topic = svyMobile
-	plugins.svyphonegapPush.subscribeToTopic(success, error, 'svyMobile')
-	//when receiving a notification display a message if UI is visible.
-	plugins.svyphonegapPush.onNotification(showMessage, success, error)
-	return _super.onShow(firstShow, event)
-}
+//Subscribe to a topic and initialize tokens on
 
-function updateToken(t) {
-	token = t;
-}
+//initialize and generate notification token
+plugins.svyphonegapPush.getToken(null, null);
+
+//subscribe to notifications where topic = svyMobile
+plugins.svyphonegapPush.subscribeToTopic(null, null, 'svyMobile')
+
+//when receiving a notification display a message if UI is visible.
+plugins.svyphonegapPush.onNotification(showMessage, null, null)
+
 
 function showMessage(data) {
 	if (data.wasTapped) {
