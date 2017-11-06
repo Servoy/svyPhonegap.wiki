@@ -81,22 +81,23 @@ Function | errorCallback | on error callback | Optional
 
 # Example Usage
 ```javascript
-//Subscribe to a topic and initialize tokens on
 
-//initialize and generate notification token
+//initialize and generate a notification token.
 plugins.svyphonegapPush.getToken(null, null);
 
-//subscribe to notifications where topic = svyMobile
+//subscribe to notifications where topic = svyMobile.
 plugins.svyphonegapPush.subscribeToTopic(null, null, 'svyMobile')
 
 //when receiving a notification display a message if UI is visible.
 plugins.svyphonegapPush.onNotification(showMessage, null, null)
 
-
+//Use a callback function to designate behavior when notification is received.
 function showMessage(data) {
+//if application is in background
 	if (data.wasTapped) {
 		plugins.dialogs.showInfoDialog('INFO', 'Notification received while UI closed.')
 	} else {
+//if application is active
 		plugins.dialogs.showInfoDialog('INFO', 'Notification received while UI visible.')
 	}
 }
