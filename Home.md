@@ -28,3 +28,5 @@ For the web services to function, we need to have also installed the particular 
 [Camera](https://github.com/Servoy/svyPhonegap/wiki/Camera) Camera and media functions
 
 [Location](https://github.com/Servoy/svyPhonegap/wiki/Location) Geolocation functionality
+
+[Push Notifications](https://github.com/Servoy/svyPhonegap/wiki/Push-Notifications) Push Notification functionality
