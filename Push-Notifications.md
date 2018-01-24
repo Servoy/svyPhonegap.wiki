@@ -2,6 +2,10 @@ Required Phonegap plugins
 ------------------
 cordova-plugin-fcm
 
+Requirements for Firebase
+------------------
+An Server key is required from Google Firebase Cloud Messaging Service.  You can get one [here](https://firebase.google.com/).  Follow instructions to attain a google-services.json file as you will need it for the build.
+
 # API Documentation 
 
 ## Method Summary
