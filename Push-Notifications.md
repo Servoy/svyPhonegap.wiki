@@ -7,17 +7,15 @@ Requirements for Firebase
 An Server key is required from Google Firebase Cloud Messaging Service.  You can get one [here](https://firebase.google.com/).  Follow instructions to attain a google-services.json file as you will need it for the build.
 
 We also need to update the config.xml file to include that resource file.  You can add the following line for the Android platform:
-<resource-file src="google-services.json" target="google-services.json"/>
+`<resource-file src="google-services.json" target="google-services.json"/>`
 
 For iOS you can add a plist file with the proper values:
-<resource-file src="GoogleService-Info.plist"/>
+`<resource-file src="GoogleService-Info.plist"/>`
 
 if using the phonegap cloud build we may have to configure a particular build type for the google-services.json to be picked up.
-<preference name='phonegap-version' value='cli-7.0.1' />
-<preference name='pgb-builder-version' value='1' />
-OR
-<preference name='phonegap-version' value='cli-6.5.0' />
-<preference name='pgb-builder-version' value='2' />
+`<preference name='phonegap-version' value='cli-6.5.0' />`
+
+`<preference name='pgb-builder-version' value='2' />`
 
 # API Documentation 
 
