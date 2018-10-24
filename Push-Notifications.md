@@ -6,7 +6,7 @@ Requirements for Firebase
 ------------------
 An Server key is required from Google Firebase Cloud Messaging Service.  You can get one [here](https://firebase.google.com/).  Follow instructions to attain a google-services.json file as you will need it for the build.
 
-We also need to update the config.xml file to include that resource file.  You can add the following line for the Android platform:
+We may also need to update the config.xml file to include that resource file.  You can add the following line for the Android platform:
 `<resource-file src="google-services.json" target="google-services.json"/>`
 
 For iOS you can add a plist file with the proper values:
