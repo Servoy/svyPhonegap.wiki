@@ -12,6 +12,13 @@ We also need to update the config.xml file to include that resource file.  You c
 For iOS you can add a plist file with the proper values:
 <resource-file src="GoogleService-Info.plist"/>
 
+if using the phonegap cloud build we may have to configure a particular build type for the google-services.json to be picked up.
+<preference name='phonegap-version' value='cli-7.0.1' />
+<preference name='pgb-builder-version' value='1' />
+OR
+<preference name='phonegap-version' value='cli-6.5.0' />
+<preference name='pgb-builder-version' value='2' />
+
 # API Documentation 
 
 ## Method Summary
