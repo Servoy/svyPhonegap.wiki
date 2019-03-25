@@ -32,7 +32,7 @@ gets the relevant proxies for the passed URL
 
 Type | Name | Summary | Required
 --- | --- | --- | ---
-String | url | url ex: (www.github.com) | Required
+String | url | url example: "www.github.com" | Required
 Function | callbackSuccess | on success callback | Optional
 Function | callbackError | on error callback | Optional
 
