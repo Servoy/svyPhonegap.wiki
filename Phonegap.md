@@ -1,1 +1,38 @@
-..
+# API Documentation 
+
+## Method Summary
+### setOnResumeMethod
+When resuming an application set a callback method.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+Function | callback | on success callback | required
+
+### setOnPauseMethod
+When pausing an application set a callback method.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+Function | callback | on success callback | required
+
+### setOnBackMethod
+When hitting the hardware back button set a callback method (Android only).
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+Function | callback | on success callback | required
+
+### exit
+Exit the application ( not to be confused with Servoy's application.exit method which only exits server session)
+
+
+# Example Usage
+```javascript
+
+```
