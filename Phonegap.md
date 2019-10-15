@@ -34,10 +34,10 @@ Exit the application ( not to be confused with Servoy's application.exit method 
 
 # Example Usage
 ```javascript
-        //check if phonegap is supported
-	plugins.svyphonegapPhonegap.executeScript('', [], support);
-	//add check for back button press
-	plugins.svyphonegapPhonegap.setOnBackMethod(goBack);
+//check if phonegap is supported
+plugins.svyphonegapPhonegap.executeScript('', [], support);
+//add check for back button press
+plugins.svyphonegapPhonegap.setOnBackMethod(goBack);
 
 function support() {
 	application.output('supported');
@@ -46,7 +46,9 @@ function support() {
 
 function goBack() {
 var ans = plugins.dialogs.showQuestionDialog('INFO', 'Exit App?', 'Yes', 'No');
-if (ans == 'Yes') {plugins.svyphonegapPhonegap.exit();}
+if (ans == 'Yes') {
+//exit app
+plugins.svyphonegapPhonegap.exit();}
 }
 
 
