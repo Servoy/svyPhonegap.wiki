@@ -15,7 +15,10 @@ document.getElementById('iframe').addEventListener('load',
             }
         )
 ```
-
+Also initialize the initial events for index.js on load of iframe.
+```
+ app.initialize();
+```
 Import svyPhonegap web service through source (GIT) or web package manager to use in your Servoy solution.
 
 # Working Example Solution
