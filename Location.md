@@ -51,6 +51,8 @@ function getLocationSuccess(pos) {
 	//send location to google map component named 'map')
 	elements.map.latitude = pos.coords.latitude;
 	elements.map.longitude = pos.coords.longitude;	
+        //clear watch once location found
+	plugins.svyphonegapLocation.clearWatch();
 }
 
 ```
