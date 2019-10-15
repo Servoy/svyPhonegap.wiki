@@ -45,11 +45,8 @@ function support() {
 }
 
 function goBack() {
-	
-		var ans = plugins.dialogs.showQuestionDialog('INFO', 'Exit App?', 'Yes', 'No');
-		if (ans == 'Yes') {
-			plugins.svyphonegapPhonegap.exit();
-		}
+var ans = plugins.dialogs.showQuestionDialog('INFO', 'Exit App?', 'Yes', 'No');
+if (ans == 'Yes') {plugins.svyphonegapPhonegap.exit();}
 }
 
 
