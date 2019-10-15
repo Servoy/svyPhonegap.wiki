@@ -15,7 +15,7 @@ document.getElementById('iframe').addEventListener('load',
             }
         )
 ```
-Also initialize the initial events for index.js on load of iframe.
+Also initialize index.js app object to get access to pause/resume/back events.
 ```
  app.initialize();
 ```
