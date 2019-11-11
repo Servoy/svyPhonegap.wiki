@@ -6,7 +6,7 @@ User Servoy's [Phonegap Build Generator](https://svymobile.servoy.com/solutions/
 
 # Getting Started with API
 
-Initialize the bridge on solution open.
+Initialize the service when solution opens.
 ```
 //initialize phonegap module
 plugins.svyphonegapPhonegap.init();	
