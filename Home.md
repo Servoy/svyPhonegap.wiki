@@ -1,9 +1,12 @@
 Welcome to the svyPhonegap wiki!
 This wiki provides comprehensive documentation for using the svyPhonegap web-service, which is bridge to connect Servoy to Phonegap’s native plugins.
 
-# Getting Started
+# Building Native Binary:
+User Servoy's [Phonegap Build Generator](https://svymobile.servoy.com/solutions/phonegapUtils/index.html#main) (currently in beta).  This application can help you fill out the template source required by [Phonegap Cloud Build](https://build.phonegap.com/apps).
 
-Then initialize the bridge on solution open.
+# Getting Started with API
+
+Initialize the bridge on solution open.
 ```
 //initialize phonegap module
 plugins.svyphonegapPhonegap.init();	
