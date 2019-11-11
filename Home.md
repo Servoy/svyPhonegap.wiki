@@ -2,21 +2,12 @@ Welcome to the svyPhonegap wiki!
 This wiki provides comprehensive documentation for using the svyPhonegap web-service, which is bridge to connect Servoy to Phonegap’s native plugins.
 
 # Getting Started
-Add dist/bridge.js and dist/index.js reference to your main index.html file within the phonegap app project directory.
+
+Then initialize the bridge on solution open.
 ```
-<script type="text/javascript" src="js/bridge.js"></script>
-```
-Then initialize the bridge on load of iframe.
-```
-document.getElementById('iframe').addEventListener('load',
-            function() {
-                Bridge.init(this);               
-            }
-        )
-```
-Also initialize index.js app object to get access to pause/resume/back events.
-```
- app.initialize();
+//initialize phonegap module
+plugins.svyphonegapPhonegap.init();	
+
 ```
 Import svyPhonegap web service through source (GIT) or web package manager to use in your Servoy solution.
 
