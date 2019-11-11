@@ -8,8 +8,10 @@ User Servoy's [Phonegap Build Generator](https://svymobile.servoy.com/solutions/
 
 Initialize the service when solution opens.
 ```
+function onSolutionOpen(arg, queryParams) {
 //initialize phonegap module
-plugins.svyphonegapPhonegap.init();	
+plugins.svyphonegapPhonegap.init();
+}	
 
 ```
 Import svyPhonegap web service through source (GIT) or web package manager to use in your Servoy solution.
