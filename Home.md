@@ -4,7 +4,7 @@ This wiki provides comprehensive documentation for using the svyPhonegap web-ser
 # Building Native Binary (Android/IOS)
 Use Servoy's [Phonegap Build Generator](https://svymobile.servoy.com/solutions/phonegapUtils/index.html#main) (currently in beta).  This application can help you fill out the template source required by [Phonegap Cloud Build](https://build.phonegap.com/apps).  It includes all of the plugins that Servoy currently supports.
 
-# Getting Started
+# Getting Started with API
 
 Import the [**phonegap.servoy**](https://github.com/Servoy/svyPhonegap/releases) solution and add it as a module to your main solution. Then install the svyPhonegap Web package service package.
 For the onSolutionOpen event initialize the phonegap scope like below:
