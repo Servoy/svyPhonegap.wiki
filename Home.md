@@ -16,7 +16,7 @@ scopes.phonegap.onSolutionOpen(arg,queryParams);
 }	
 
 ```
-Import svyPhonegap web service through source (GIT) or web package manager to use in your Servoy solution.
+Import svyPhonegap web service and phonegap module through source (GIT) or web package manager to use in your Servoy solution.
 
 # Working Example Solution
 To see a Servoy solution that utilizes this web service check out [svyMobile](https://github.com/Servoy/svyMobile/).
