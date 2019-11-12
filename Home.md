@@ -7,7 +7,7 @@ User Servoy's [Phonegap Build Generator](https://svymobile.servoy.com/solutions/
 # Getting Started
 
 Import the **phonegap.servoy** solution and add it as a module to your main solution. Also install the Web package service package.
-Then onSolutionOpen of your main solution:
+Then onSolutionOpen event:
 ```
 function onSolutionOpen(arg, queryParams) {
 //initialize phonegap module
