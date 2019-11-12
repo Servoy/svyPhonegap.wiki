@@ -6,9 +6,7 @@ User Servoy's [Phonegap Build Generator](https://svymobile.servoy.com/solutions/
 
 # Getting Started
 
-Import the phonegap.servoy solution
-
-Install the Web package service.
+Import the **phonegap.servoy** solution and install the Web package service package.
 Then onSolutionOpen of your main solution:
 ```
 function onSolutionOpen(arg, queryParams) {
