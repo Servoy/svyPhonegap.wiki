@@ -6,8 +6,8 @@ Use Servoy's [Phonegap Build Generator](https://svymobile.servoy.com/solutions/p
 
 # Getting Started with API
 
-Import the [**phonegap.servoy**](https://github.com/Servoy/svyPhonegap/releases) solution and add it as a module to your main solution. Then install the svyPhonegap Web package service package.
-For the onSolutionOpen event initialize the phonegap scope as shown below:
+Import the [**phonegap.servoy**](https://github.com/Servoy/svyPhonegap/releases) solution and add it as a module to your main solution. The svyPhonegap Web package service package should also be installed.
+Within the onSolutionOpen event initialize the phonegap scope as shown below:
 ```
 function onSolutionOpen(arg, queryParams) {
 //initialize phonegap module
@@ -16,7 +16,7 @@ scopes.phonegap.onSolutionOpen(arg,queryParams);
 }	
 
 ```
-You can import svyPhonegap web service and phonegap module through source (GIT) or web package manager to use in your Servoy solution.  OR just import the phonegap.servoy within the IDE.
+You can also import svyPhonegap web service and phonegap module through source (GIT)
 
 # Working Example Solution
 To see a Servoy solution that utilizes this web service check out [svyMobile](https://github.com/Servoy/svyMobile/).
