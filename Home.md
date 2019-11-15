@@ -18,7 +18,7 @@ scopes.phonegap.onSolutionOpen(arg,queryParams);
 ```
 You can also import svyPhonegap web service and phonegap module through source (GIT)
 
-# Working Example Solution
+# Working Example
 To see a Servoy solution that utilizes this web service check out [svyMobile](https://github.com/Servoy/svyMobile/).
 
 # Documentaion on specific services or plugins
