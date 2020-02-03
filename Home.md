@@ -17,7 +17,7 @@ scopes.phonegap.onSolutionOpen(arg,queryParams);
 }	
 
 ```
-You can also import svyPhonegap web service and phonegap module through source (GIT)
+You can also import svyPhonegap web service and phonegap module through source (GIT) then import them as projects in your workspace.
 
 # Working Example
 To see a Servoy solution that utilizes this web service check out [svyMobile](https://github.com/Servoy/svyMobile/).
