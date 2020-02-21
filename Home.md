@@ -22,7 +22,7 @@ You can also import svyPhonegap web service and phonegap module through source (
 # Working Example
 To see a Servoy solution that utilizes this web service check out [svyMobile](https://github.com/Servoy/svyMobile/).
 
-# Documentaion on specific services or plugins
+# Documentation on specific services or plugins
 For the web services to function, we need to have also installed the particular phonegap plugins mentioned.
 
 [Browser](https://github.com/Servoy/svyPhonegap/wiki/Browser) In-app browser related functions
