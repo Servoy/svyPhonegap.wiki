@@ -31,6 +31,9 @@ Function | callback | on success callback | required
 ### exit
 Exit the application ( not to be confused with Servoy's application.exit method which only exits server session)
 
+### quitServoySolution
+Quit/logout to the main solution (calling this instead of security.logout allows us to re-init plugins again)
+
 
 # Example Usage
 ```javascript
