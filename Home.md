@@ -12,9 +12,14 @@ Within the onSolutionOpen event initialize the phonegap scope as shown below:
 ```
 function onSolutionOpen(arg, queryParams) {
 //initialize phonegap module
-scopes.phonegap.onSolutionOpen(arg,queryParams);
+scopes.phonegap.onSolutionOpen(arg,queryParams, onReadyCallback);
 
 }	
+
+function onReadyCallback(){
+//device is ready, get information from a plugin
+plugins.svyphonegapDevice.getDeviceInfo();
+}
 
 ```
 You can also import svyPhonegap web service and phonegap module through source (GIT) then import them as projects in your workspace.
