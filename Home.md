@@ -4,7 +4,7 @@ This wiki provides comprehensive documentation for using the svyPhonegap web-ser
 # Building Native Binary (Android/IOS)
 Use Servoy's [Phonegap Build Generator](https://svymobile.servoy.com/solutions/phonegapUtils/index.html#main).  This application can help you fill out the template source required by [Phonegap Cloud Build](https://build.phonegap.com/apps).  It includes all of the plugins that Servoy currently supports.
 
-# Getting Started with API
+# Getting Started
 
 Import the [**phonegap.servoy**](https://github.com/Servoy/svyPhonegap/releases) solution and add it as a module to your main solution. The svyPhonegap service should also be installed from the web package manager 
  if it does not automatically import with solution.
@@ -18,7 +18,7 @@ scopes.phonegap.onSolutionOpen(arg,queryParams, onReadyCallback);
 
 function onReadyCallback(){
 //device is ready, get information from a plugin
-plugins.svyphonegapDevice.getDeviceInfo();
+application.output(plugins.svyphonegapDevice.getDeviceInfo());
 }
 
 ```
