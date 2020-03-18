@@ -24,7 +24,7 @@ application.output(plugins.svyphonegapDevice.getDeviceInfo());
 You can also add the phonegap module through source (GIT) then import as an existing project in your workspace.
 
 # Working Example
-To see a Servoy solution that utilizes this web service check out [svyMobile](https://github.com/Servoy/svyMobile/).
+To see a Servoy solution that utilizes this module check out [svyMobile](https://github.com/Servoy/svyMobile/).
 
 # Documentation on specific services or plugins
 For the web services to function, we need to have also installed the particular phonegap plugins mentioned.
