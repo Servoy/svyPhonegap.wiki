@@ -7,6 +7,9 @@ Activate card reader
 ### swipe
 Prepare card reader to accept a swipe
 
+### cancelTask
+Cancel current task or swipe
+
 ### registerObservers
 Register observers for reader events	
 
