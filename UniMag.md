@@ -31,6 +31,8 @@ Function | OnSystemMessage | note yet implemented | Optional
 # Example Usage
 ```javascript
 var connected = false;
+
+//on first show of form or scope, try to activate the device:
 function onShow(firstShow, event) {
 //disconnect if connected
 if (connected) {plugins.svyphonegapUnimag.deactivate();}
@@ -42,6 +44,7 @@ plugins.svyphonegapUnimag.activate();
 }
 
 function OnConnect() {	
+        connected = true;
 	//start looking for a swipe
 	plugins.svyphonegapUnimag.swipe();
 }
