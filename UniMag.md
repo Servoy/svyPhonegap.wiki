@@ -48,7 +48,10 @@ function OnConnect() {
 
 function OnDidReceiveCardData(d1, d2) {
 	var messages = 'Data retrieved: \n';
+
+        //get base16 encoded string
 	messages += d1 + '\n \n';
+        //get ASCII string, with escape chars
 	messages += d2;
         // print out data
 	application.output(messages);
