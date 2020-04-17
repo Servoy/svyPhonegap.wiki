@@ -40,7 +40,7 @@ function onShow(firstShow, event) {
 //disconnect if connected
 if (connected) {plugins.svyphonegapUnimag.deactivate();}
 //register listeners
-plugins.svyphonegapUnimag.registerObservers(null, null, OnConnect, null, null, null, OnCardSwipe, null, OnDidReceiveCardData, null, null, null, null, null)
+plugins.svyphonegapUnimag.registerObservers(null, null, OnConnect, null, null, null, null, null, OnDidReceiveCardData, null, null, null, null, null)
 //Activate device
 plugins.svyphonegapUnimag.activate();
 
