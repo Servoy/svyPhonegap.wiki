@@ -24,7 +24,7 @@ You can also add the phonegap module through source (GIT) then import as an exis
 To see a Servoy solution that utilizes this module check out [svyMobile](https://github.com/Servoy/svyMobile/).
 
 # Building Native Binary (Android/IOS)
-Use Servoy's [Phonegap Build Generator](https://phonegaputils.servoy.com/solutions/phonegapUtils/index.html).  This application can help you fill out the template source required by [Phonegap Cloud Build](https://build.phonegap.com/apps).  It includes all of the plugins that Servoy currently supports.
+Use Servoy's [Phonegap Build Generator](https://phonegaputils.servoy.com).  This application can help you fill out the template source required.  It includes all of the plugins that Servoy currently supports.
 
 If you need to generate certificates for the app store more information read this [phonegap guide](https://docs.google.com/document/d/e/2PACX-1vTVw6Q4RYwnZE9F4f_-kRxxhFX-yV0adL_wdHwADJMNLGwBa9fUQaEF2LWuW3xD_kW3sOowrQZEXbvY/pub?&embedded=true).
 
