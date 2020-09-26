@@ -26,7 +26,7 @@ To see a Servoy solution that utilizes this module check out [svyMobile](https:/
 # Building Native Binary (Android/IOS)
 Use Servoy's [Phonegap Build Generator](https://phonegaputils.servoy.com).  This application can help you fill out the configurations required.
 
-If you need to generate certificates for the app store more information read this [guide](https://docs.google.com/document/d/e/2PACX-1vTVw6Q4RYwnZE9F4f_-kRxxhFX-yV0adL_wdHwADJMNLGwBa9fUQaEF2LWuW3xD_kW3sOowrQZEXbvY/pub?&embedded=true).
+If you need to generate certificates for the relevant app store(s) read this [guide](https://docs.google.com/document/d/e/2PACX-1vTVw6Q4RYwnZE9F4f_-kRxxhFX-yV0adL_wdHwADJMNLGwBa9fUQaEF2LWuW3xD_kW3sOowrQZEXbvY/pub?&embedded=true).
 
 # Documentation on specific services or plugins
 For the web services to function, we need to have also installed the particular phonegap plugins mentioned.
