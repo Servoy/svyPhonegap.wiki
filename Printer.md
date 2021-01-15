@@ -6,7 +6,7 @@ cordova-plugin-printer
 
 ## Method Summary
 ### print
-Print content
+Print content. Shows a dialog to print content from local or network printer via the Android Print or Apple AirPrint Interfaces.
 
 **Params**
 
