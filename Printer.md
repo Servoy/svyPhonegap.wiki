@@ -26,3 +26,5 @@ content += 'ipsum quia dolor sit amet, consectetur, adipisci velit..."</h4>';
 content += 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque id sagittis orci.';
 plugins.svyphonegapPrinter.print(content)
 ```
+
+For more examples of usage check out the svyMobile project.
