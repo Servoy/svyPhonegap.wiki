@@ -16,6 +16,16 @@ String | content | content | Required
 Object | options | options | Optional
 Function | callback | on success callback | Optional
 
+### printPDF
+Print a base64 encoded PDF file. Shows a dialog to print content from local or network printer via the Android Print or Apple AirPrint Interfaces.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+String | content | Base64 encoded PDF string | Required
+Function | callback | on success callback | Optional
+
 
 
 # Example Usage
