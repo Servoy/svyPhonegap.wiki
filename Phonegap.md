@@ -64,4 +64,9 @@ plugins.svyphonegapPhonegap.exit();}
 }
 
 
+//Play a beep sound/ringtone on the phone
+function onAction$beep(event) {
+	plugins.svyphonegapPhonegap.executeScript('navigator.notification.beep(1)');	
+}
+
 ```
