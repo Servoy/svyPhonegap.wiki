@@ -1,6 +1,15 @@
 # API Documentation 
 
 ## Method Summary
+### executeScript
+Execute client side script
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+String | script | script to execute | required
+
 ### setOnResumeMethod
 When resuming an application set a callback method.
 
