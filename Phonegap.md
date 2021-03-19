@@ -69,4 +69,10 @@ function onAction$beep(event) {
 	plugins.svyphonegapPhonegap.executeScript('navigator.notification.beep(1)');	
 }
 
+//Vibrate phone for 1000 ms
+function onAction$vibrate(event) {
+	plugins.svyphonegapPhonegap.executeScript('navigator.vibrate(1000)');	
+}
+
+
 ```
