@@ -66,12 +66,12 @@ plugins.svyphonegapPhonegap.exit();}
 
 //Play a beep sound/ringtone on the phone
 function onAction$beep(event) {
-	plugins.svyphonegapPhonegap.executeScript('navigator.notification.beep(1)');	
+	plugins.svyphonegapPhonegap.beep(1);
 }
 
 //Vibrate phone for 1000 ms
 function onAction$vibrate(event) {
-	plugins.svyphonegapPhonegap.executeScript('navigator.vibrate(1000)');	
+	plugins.svyphonegapPhonegap.vibrate(1000);	
 }
 
 
