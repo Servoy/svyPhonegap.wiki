@@ -112,4 +112,7 @@ function showMessage(data) {
 	}
 }
 
+//Sending a message
+plugins.svyphonegapPush.sendNotification('fcmAuthKey', 'INFO', 'This is a push notification message for you', 'svyMobile',null,null )
+
 ```
