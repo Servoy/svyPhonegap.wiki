@@ -12,6 +12,8 @@ We may also need to update the config.xml depending on the SDK to include that r
 For iOS you can add a plist file with the proper values:
 `<resource-file src="GoogleService-Info.plist"/>`
 
+To test out push notifications you can also try using the service at https://pushtry.com/
+
 # API Documentation 
 
 ## Method Summary
