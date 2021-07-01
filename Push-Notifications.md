@@ -12,6 +12,8 @@ We may also need to update the config.xml depending on the SDK to include that r
 For iOS you can add a plist file with the proper values:
 `<resource-file src="GoogleService-Info.plist"/>`
 
+For iOS, you will also need to generate an Apple Push Notification certificate (APN) within the Certificates, Identifiers, and Profiles page.  Within FCM console, make sure to upload those certificates.
+
 # API Documentation 
 
 ## Method Summary
