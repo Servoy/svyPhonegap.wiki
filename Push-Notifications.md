@@ -24,8 +24,7 @@ Get a callback every time a token is generated, including the initial generation
 
 Type | Name | Summary | Required
 --- | --- | --- | ---
-Function | successCallback | on success callback | Optional
-Function | errorCallback | on error callback | Optional
+Function | callback | on success callback | Optional
 
 ### getToken
 Generate a token
@@ -34,8 +33,7 @@ Generate a token
 
 Type | Name | Summary | Required
 --- | --- | --- | ---
-Function | successCallback | on success callback | Optional
-Function | errorCallback | on error callback | Optional
+Function | callback | on success callback | Optional
 
 ### subscribeToTopic
 Subscribe to a topic and get notifications
@@ -46,9 +44,9 @@ Topic String must match the following regular expression: "[a-zA-Z0-9-_.~%]{1,90
 
 Type | Name | Summary | Required
 --- | --- | --- | ---
-Function | successCallback | on success callback | Optional
-Function | errorCallback | on error callback | Optional
 String | Topic | Topic to subscribe | Required
+Function | callback | on success callback | Optional
+
 
 ### unubscribeFromTopic
 unSubscribe from a topic and no longer receive notifications.
@@ -59,9 +57,9 @@ Topic String must match the following regular expression: "[a-zA-Z0-9-_.~%]{1,90
 
 Type | Name | Summary | Required
 --- | --- | --- | ---
-Function | successCallback | on success callback | Optional
-Function | errorCallback | on error callback | Optional
 String | Topic | Topic to unsubscribe from | Required
+Function | callback | on success callback | Optional
+
 
 ### onNotification
 Define the behavior receiving a notification.
@@ -71,8 +69,6 @@ Define the behavior receiving a notification.
 Type | Name | Summary | Required
 --- | --- | --- | ---
 Function | onNotificationCallback | when notification is received | Optional
-Function | successCallback | on success callback | Optional
-Function | errorCallback | on error callback | Optional
 
 ### sendNotification
 Send a notification to devices that are subscribed to a particular topic.
@@ -86,6 +82,7 @@ String | authKey | FCM server key | Required
 String | title | Notification Title | Required
 String | body | Notification Body | Required
 String | topic | send to subscribed notification topic | Optional
+String | channel | send to an urgent channel to show notification in foreground ('urgent_channel') | Optional
 Function | successCallback | on success callback | Optional
 Function | errorCallback | on error callback | Optional
 
@@ -95,13 +92,13 @@ Function | errorCallback | on error callback | Optional
 ```javascript
 
 //initialize and generate a notification token.
-plugins.svyphonegapPush.getToken(null, null);
+plugins.svyphonegapPush.getToken();
 
 //subscribe to notifications where topic = svyMobile.
-plugins.svyphonegapPush.subscribeToTopic(null, null, 'svyMobile')
+plugins.svyphonegapPush.subscribeToTopic('svyMobile')
 
 //when receiving a notification display a message if UI is visible.
-plugins.svyphonegapPush.onNotification(showMessage, null, null)
+plugins.svyphonegapPush.onNotification(showMessage)
 
 //Use a callback function to designate behavior when notification is received.
 function showMessage(data) {
@@ -115,6 +112,6 @@ function showMessage(data) {
 }
 
 //Sending a message
-plugins.svyphonegapPush.sendNotification('fcmAuthKey', 'INFO', 'This is a push notification message for you', 'svyMobile',null,null )
+plugins.svyphonegapPush.sendNotification('fcmAuthKey', 'INFO', 'This is a push notification message for you', 'svyMobile')
 
 ```
