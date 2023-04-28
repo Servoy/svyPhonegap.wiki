@@ -112,6 +112,10 @@ Function | callbackError | on error callback | Optional
 
 # Example Usage
 ```javascript
+//first prepare the scanner 
+plugins.svyphonegapQrscanner.prepare()
+
+//call to scan a code
 plugins.svyphonegapQrscanner.scan(scanSuccess,scanFail)
 
 function scanSuccess(result){
