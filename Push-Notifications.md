@@ -82,7 +82,7 @@ String | authKey | FCM server key | Required
 String | title | Notification Title | Required
 String | body | Notification Body | Required
 String | topic | send to subscribed notification topic | Optional
-String | channel | send to an urgent channel to show notification in foreground ('urgent_channel') | Optional
+String | channel | send to an urgent channel to show notification in foreground ('urgent_alert') | Optional
 Function | successCallback | on success callback | Optional
 Function | errorCallback | on error callback | Optional
 
