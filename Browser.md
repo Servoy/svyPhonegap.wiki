@@ -1,10 +1,3 @@
-Required Phonegap plugins
---------------------
-cordova-plugin-inappbrowser
-
-cordova-plugin-device
-
-
 # API Documentation 
 
 ## Method Summary
