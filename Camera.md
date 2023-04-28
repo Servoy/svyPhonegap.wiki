@@ -1,7 +1,3 @@
-Required Phonegap plugins
-------------------
-cordova-plugin-camera
-
 # API Documentation 
 
 ## Method Summary
