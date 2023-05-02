@@ -12,7 +12,6 @@ Object | options | Options object example: {width:640, height:480, quality: 100}
 Function | successCallback | on success callback | Optional
 Function | errorCallback | on error callback | Optional
 
-## Method Summary
 ### stopCamera
 Turns off the camera preview
 
@@ -23,7 +22,6 @@ Type | Name | Summary | Required
 Function | successCallback | on success callback | Optional
 Function | errorCallback | on error callback | Optional
 
-## Method Summary
 ### startCamera
 Start the camera preview
 
@@ -35,7 +33,6 @@ Object | options | Options object | Required
 Function | successCallback | on success callback | Optional
 Function | errorCallback | on error callback | Optional
 
-## Method Summary
 ### setCameraOption
 Start the camera preview
 
