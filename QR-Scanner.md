@@ -15,7 +15,6 @@ Type | Name | Summary | Required
 Function | callbackSuccess | on success callback | Optional
 Function | callbackError | on error callback | Optional
 
-## Method Summary
 ### getStatus
 Get status of scanner
 
@@ -25,7 +24,6 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Function | callbackSuccess | on success callback | Optional
 
-## Method Summary
 ### show
 Show the scanner
 
@@ -35,7 +33,6 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Function | callbackSuccess | on success callback | Optional
 
-## Method Summary
 ### scan
 Scan a QR code using phone camera
 
@@ -46,7 +43,6 @@ Type | Name | Summary | Required
 Function | callbackSuccess | on success callback | Optional
 Function | callbackError | on error callback | Optional
 
-## Method Summary
 ### destroy
 Remove the QR Scanner
 
@@ -56,7 +52,6 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Function | callbackSuccess | on success callback | Optional
 
-## Method Summary
 ### cancelScan
 Hides the QR Scanner
 
@@ -66,7 +61,6 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Function | callbackSuccess | on success callback | Optional
 
-## Method Summary
 ### hide
 Hides the QR Scanner
 
@@ -76,7 +70,6 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Function | callbackSuccess | on success callback | Optional
 
-## Method Summary
 ### enableLight
 turns on flash of camera if available
 
@@ -87,7 +80,6 @@ Type | Name | Summary | Required
 Function | callbackSuccess | on success callback | Optional
 Function | callbackError | on error callback | Optional
 
-## Method Summary
 ### disableLight
 turns off flash of camera
 
@@ -98,7 +90,6 @@ Type | Name | Summary | Required
 Function | callbackSuccess | on success callback | Optional
 Function | callbackError | on error callback | Optional
 
-## Method Summary
 ### useCamera
 set which camera to use
 
