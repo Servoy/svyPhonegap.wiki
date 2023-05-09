@@ -23,7 +23,12 @@ var options = {
   correctOrientation: true
 }
 
+//Tie to a button action
+function onActionClickButton(){
 plugins.svyphonegapCamera.getPicture(getPicSuccess, getPicFail, options);
+}
+
+
 
 /**
  * Callback when picture received successfully
