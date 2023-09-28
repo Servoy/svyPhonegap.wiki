@@ -24,7 +24,7 @@ You can also add the phonegap module through source (GIT) then import as an exis
 To see a Servoy solution that utilizes this module check out [svyMobile](https://github.com/Servoy/svyMobile/).
 
 # Building Native Binary (Android/IOS)
-Use Servoy's [Cloud Control Center](https://admin.servoy-cloud.eu/) The service will help you fill out the configurations required and generate a native mobile binary.
+Use Servoy's [Cloud Control Center](https://admin.servoy-cloud.eu/). The service will help you fill out the configurations required and generate a native mobile binary.
 
 ![image](https://github.com/Servoy/svyMobile/assets/7150474/94e9c8b2-0996-4a9c-a484-f466521c812a)
 ![image](https://github.com/Servoy/svyMobile/assets/7150474/38314034-1886-4e95-9a71-7f1aee620aa6)
